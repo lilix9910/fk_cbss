@@ -11,20 +11,20 @@
     for (var i = 1; i < 1000; i++) window.clearInterval(i);
 
     // 1. 隐藏浮动控件
-    function performHide() {
-        var selectors = [
-            '.dashboardBtn_Doscf1',
-            // '.custServerAssistantBtnBg_XfxhM2',
-            '.autoDispatchBtnContent_5225NP'
-        ];
-        selectors.forEach(function(s) {
-            var el = document.querySelector(s);
-            if (el) {
-                el.style.display = 'none';
-                console.log('已隐藏控件: ' + s);
-            }
-        });
-    }
+    // function performHide() {
+    //     var selectors = [
+    //         '.dashboardBtn_Doscf1',
+    //         '.custServerAssistantBtnBg_XfxhM2',
+    //         '.autoDispatchBtnContent_5225NP'
+    //     ];
+    //     selectors.forEach(function(s) {
+    //         var el = document.querySelector(s);
+    //         if (el) {
+    //             el.style.display = 'none';
+    //             console.log('已隐藏控件: ' + s);
+    //         }
+    //     });
+    // }
 
     // 2. 水印隐藏逻辑
     function hideWatermark() {
@@ -141,6 +141,6 @@
 
     // 立即启动
     hideWatermark();
-    performHide();
+    // performHide();
     document.title = "【已启动】" + new Date().toLocaleTimeString();
 })();
