@@ -14,7 +14,7 @@
     function performHide() {
         var selectors = [
             '.dashboardBtn_Doscf1',
-            '.custServerAssistantBtnBg_XfxhM2',
+            // '.custServerAssistantBtnBg_XfxhM2',
             '.autoDispatchBtnContent_5225NP'
         ];
         selectors.forEach(function(s) {
